@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annex B</title>
+  <meta name="description" content="Annex B.">
+  <meta name="theme-color" content="#0B0A07">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preload" href="fonts/AtlasScribble2024-Regular.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+
+  <!-- Splash -->
+  <div class="splash" id="splash">
+    <img src="images/AB_High-Res_Logo_WHITE.png" alt="Annex B" class="splash-logo">
+  </div>
+
+  <!-- Navigation -->
+  <nav class="site-nav">
+    <div class="nav-left">
+      <a href="#music" data-page="music">music</a>
+      <a href="#merch" data-page="merch">merch</a>
+    </div>
+    <a href="#home" class="nav-logo" data-page="home">
+      <img src="images/AB_High-Res_Logo_WHITE.png" alt="Annex B">
+    </a>
+    <div class="nav-right">
+      <a href="#about" data-page="about">about</a>
+      <a href="#shows" data-page="shows">shows</a>
+    </div>
+    <button class="nav-toggle" aria-label="menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <main>
+
+    <!-- ======== HOME ======== -->
+    <section id="page-home" class="page active">
+
+      <div class="hero">
+        <div class="hero-image" style="background-image: url('images/gone-fire-silhouette.jpg');"></div>
+      </div>
+
+      <div class="line-sep"></div>
+
+      <div class="section">
+        <div class="section-inner">
+          <p class="section-heading">latest release</p>
+          <div class="latest">
+            <a href="#" class="latest-art latest-art-link" data-album="eli">
+              <img src="images/eli.jpg" alt="Eli">
+            </a>
+            <div class="latest-info">
+              <h2 class="latest-title">Eli</h2>
+              <p class="latest-meta">2024 — single</p>
+              <a href="#music" data-page="music" class="link-underline">listen</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="photo-break" style="background-image: url('images/imsick-sparks.jpg');"></div>
+
+      <div class="site-footer">
+        <div class="footer-inner">
+          <div>
+            <div class="footer-logo">
+              <img src="images/AB_High-Res_Logo_WHITE.png" alt="Annex B">
+            </div>
+          </div>
+          <div class="footer-links">
+            <a href="#music" data-page="music">music</a>
+            <a href="#merch" data-page="merch">merch</a>
+            <a href="#about" data-page="about">about</a>
+            <a href="#shows" data-page="shows">shows</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Annex B</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== MUSIC ======== -->
+    <section id="page-music" class="page">
+
+      <div class="music-page-top"></div>
+
+      <div class="section">
+        <div class="section-inner">
+          <p class="section-heading">discography</p>
+          <div class="discography-grid">
+
+            <div class="release-card" data-album="cauterize">
+              <div class="release-card-art">
+                <img src="images/cauterize.jpg" alt="cauterize">
+              </div>
+              <div class="release-card-info">
+                <h3>cauterize</h3>
+                <p>single — upcoming</p>
+              </div>
+            </div>
+
+            <div class="release-card" data-album="eli">
+              <div class="release-card-art">
+                <img src="images/eli.jpg" alt="Eli">
+              </div>
+              <div class="release-card-info">
+                <h3>Eli</h3>
+                <p>single — 2024</p>
+              </div>
+            </div>
+
+            <div class="release-card" data-album="gone-ep">
+              <div class="release-card-art">
+                <img src="images/Gone EP Cover FINAL.jpg" alt="Gone">
+              </div>
+              <div class="release-card-info">
+                <h3>Gone</h3>
+                <p>EP — 2024</p>
+              </div>
+            </div>
+
+            <div class="release-card" data-album="remain">
+              <div class="release-card-art">
+                <img src="images/Remain - Single AA.jpg" alt="Remain">
+              </div>
+              <div class="release-card-info">
+                <h3>Remain</h3>
+                <p>single — 2023</p>
+              </div>
+            </div>
+
+            <div class="release-card" data-album="imsick">
+              <div class="release-card-art">
+                <img src="images/I'mSick - Single AA.jpg" alt="I'mSick">
+              </div>
+              <div class="release-card-info">
+                <h3>I'mSick</h3>
+                <p>single — 2023</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Album Detail Overlay -->
+      <div class="album-overlay">
+        <div class="album-overlay-bg">
+          <img src="" alt="" class="album-overlay-bg-img">
+        </div>
+        <button class="overlay-close">close</button>
+        <div class="album-overlay-inner">
+          <div class="album-overlay-art">
+            <img src="" alt="">
+          </div>
+          <div class="album-overlay-info">
+            <h2 class="album-overlay-title"></h2>
+            <p class="album-overlay-meta"></p>
+            <div class="track-list"></div>
+            <div class="stream-links"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-footer">
+        <div class="footer-inner">
+          <div>
+            <div class="footer-logo">
+              <img src="images/AB_High-Res_Logo_WHITE.png" alt="Annex B">
+            </div>
+          </div>
+          <div class="footer-links">
+            <a href="#merch" data-page="merch">merch</a>
+            <a href="#about" data-page="about">about</a>
+            <a href="#shows" data-page="shows">shows</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Annex B</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== MERCH ======== -->
+    <section id="page-merch" class="page">
+
+      <div class="section coming-soon-section">
+        <div class="section-inner">
+          <p class="section-heading">store</p>
+          <p class="coming-soon">coming soon.</p>
+        </div>
+      </div>
+
+      <div class="site-footer">
+        <div class="footer-inner">
+          <div>
+            <div class="footer-logo">
+              <img src="images/AB_High-Res_Logo_WHITE.png" alt="Annex B">
+            </div>
+          </div>
+          <div class="footer-links">
+            <a href="#music" data-page="music">music</a>
+            <a href="#about" data-page="about">about</a>
+            <a href="#shows" data-page="shows">shows</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Annex B</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ABOUT ======== -->
+    <section id="page-about" class="page">
+
+      <div class="photo-break" style="background-image: url('images/gone-door.jpg'); height: 50vh; margin-top: 5rem;"></div>
+
+      <div class="section">
+        <div class="section-inner">
+          <p class="section-heading">about</p>
+
+          <div class="about-block">
+            <p>Annex B started as a name written on the back of a notebook. no plan. just a feeling that something needed to be said out loud — or at least sung into a dark room where nobody was listening yet.</p>
+
+            <p>the music sits somewhere between the cinematic and the confessional. big sounds that still feel close. like M83 playing in a room the size of a closet, or twenty one pilots if they whispered more.</p>
+          </div>
+
+          <div class="about-pullquote">
+            we don't make music for the hallways. we make it for the rooms they forgot to number.
+          </div>
+
+          <div class="about-split">
+            <div class="about-block">
+              <p>the name is the whole point. an annex is the part of the building they added later — the wing that's not on the original blueprint. the B side. the thing you almost didn't find.</p>
+
+              <p>every song is a room. every album is a building. and this — this is the annex.</p>
+            </div>
+            <div class="about-photo">
+              <img src="images/gone-stripped.jpg" alt="">
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="photo-break" style="background-image: url('images/imsick-lake.jpg'); height: 40vh;"></div>
+
+      <div class="site-footer">
+        <div class="footer-inner">
+          <div>
+            <div class="footer-logo">
+              <img src="images/AB_High-Res_Logo_WHITE.png" alt="Annex B">
+            </div>
+          </div>
+          <div class="footer-links">
+            <a href="#music" data-page="music">music</a>
+            <a href="#merch" data-page="merch">merch</a>
+            <a href="#shows" data-page="shows">shows</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Annex B</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== SHOWS ======== -->
+    <section id="page-shows" class="page">
+
+      <div class="photo-break" style="background-image: url('images/gone-fire.jpg'); height: 35vh; margin-top: 5rem;"></div>
+
+      <div class="section coming-soon-section">
+        <div class="section-inner">
+          <p class="section-heading">shows</p>
+          <p class="coming-soon">nothing announced yet.</p>
+        </div>
+      </div>
+
+      <div class="site-footer">
+        <div class="footer-inner">
+          <div>
+            <div class="footer-logo">
+              <img src="images/AB_High-Res_Logo_WHITE.png" alt="Annex B">
+            </div>
+          </div>
+          <div class="footer-links">
+            <a href="#music" data-page="music">music</a>
+            <a href="#merch" data-page="merch">merch</a>
+            <a href="#about" data-page="about">about</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Annex B</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
